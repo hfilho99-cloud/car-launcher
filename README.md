@@ -1,2 +1,2 @@
 # car-launcher
-Car launcher for carlinkit sm6226
+Car launcher for carlinkit sm6225
